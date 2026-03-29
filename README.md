@@ -1,0 +1,2 @@
+# script
+hide hub script
